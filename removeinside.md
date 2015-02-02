@@ -1,0 +1,1 @@
+# How to remove inside lines from a print and play
